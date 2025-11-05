@@ -2,7 +2,7 @@
 This project was created as part of the Git & GitHub Lab.
 
 ## About
-- Created by: Noura Al-mutiri
+- Created by: Norah
 - Course: ITWC 205
 - Date: November 2025
 
